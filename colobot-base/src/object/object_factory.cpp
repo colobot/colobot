@@ -359,7 +359,7 @@ CObjectUPtr CObjectFactory::CreateFromBlueprint(const ObjectCreateParams& params
 
         if ( it.file.size() )
         {
-            bool success = it.isCopy?
+            [[maybe_unused]] bool success = it.isCopy?
                 m_oldModelManager->AddModelCopy(it.file, it.isMirrored, rank, params.team) :
                 m_oldModelManager->AddModelReference(it.file, it.isMirrored, rank, params.team);
             assert(success);
