@@ -1832,6 +1832,10 @@ char CApplication::GetLanguageChar() const
             langChar = 'B';
             break;
 
+        case LANGUAGE_SPANISH_SPAIN:
+            langChar = 'S';
+            break;
+
     }
     return langChar;
 }

@@ -29,7 +29,8 @@ const std::map<Language, std::string> LANGUAGE_MAP = {
     { LANGUAGE_FRENCH,  "fr" },
     { LANGUAGE_POLISH,  "pl" },
     { LANGUAGE_RUSSIAN, "ru" },
-    { LANGUAGE_PORTUGUESE_BRAZILIAN, "pt" }
+    { LANGUAGE_PORTUGUESE_BRAZILIAN, "pt" },
+    { LANGUAGE_SPANISH_SPAIN, "es" }
 };
 
 bool ParseLanguage(const std::string& str, Language& language)

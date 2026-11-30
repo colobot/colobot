@@ -1,0 +1,325 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2016-03-30 13:45+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Name=
+#: colobot.ini:1
+#, no-wrap
+msgid "Colobot"
+msgstr "Colobot"
+
+#. type: GenericName=
+#: colobot.ini:2
+#, no-wrap
+msgid "Game to learn programming"
+msgstr "Juego para aprender a programar"
+
+#. type: Comment=
+#: colobot.ini:3
+#, no-wrap
+msgid "Colonize with bots"
+msgstr "Colonizando con robots"
+
+#. type: Keywords=
+#: colobot.ini:4
+#, no-wrap
+msgid "robots;3d;space;astronaut;java;c++;"
+msgstr "robots;3d;espacio;astronauta;java;c++"
+
+#. type: =head1
+#: colobot.pod:3
+msgid "NAME"
+msgstr "NOMBRE"
+
+#. type: textblock
+#: colobot.pod:5
+msgid "colobot - educational programming strategy game"
+msgstr "colobot - juego educativo de programación con estrategia"
+
+#. type: =head1
+#: colobot.pod:7
+msgid "SYNOPSIS"
+msgstr "RESUMEN"
+
+#. type: textblock
+#: colobot.pod:9
+msgid "B<colobot>"
+msgstr "B<colobot>"
+
+#. type: =head1
+#: colobot.pod:11
+msgid "DESCRIPTION"
+msgstr "DESCRIPCIÓN"
+
+#. type: textblock
+#: colobot.pod:13
+msgid ""
+"Colobot (Colonize with Bots) is an educational game aiming to teach "
+"programming through entertainment. You are playing as an astronaut on a "
+"journey with robot helpers to find a planet for colonization. It features 3D "
+"real-time graphics and a C++ and Java-like, object-oriented language, CBOT, "
+"which can be used to program the robots available in the game."
+msgstr ""
+"Colobot (Colonizar con Bots) es un juego educativo que quiere enseñar "
+"programación de forma entretenida. Juegas como un astronauta que lleva robots"
+"en un viaje para encontrar un planeta colonizable. Tiene gráficos 3D en tiempo"
+"real y un lenguage de programación orientado o objetos CBOT parecido a Java y "
+"C++ que puede usarse para programar los robots del juego."
+
+#. type: =head1
+#: colobot.pod:19
+msgid "OPTIONS"
+msgstr "OPCIONES"
+
+#. type: =item
+#: colobot.pod:23
+msgid "B<-help>"
+msgstr "B<-help>"
+
+#. type: textblock
+#: colobot.pod:25
+msgid "Display a short help text"
+msgstr "Mostrar un texto corto de ayuda"
+
+#. type: =item
+#: colobot.pod:27
+msgid "B<-resolution> I<WxH>"
+msgstr "B<-resolution> I<WxH>"
+
+#. type: textblock
+#: colobot.pod:29
+msgid "Set runtime screen resolution"
+msgstr "Configurar resolución de pantalla de ejecutable"
+
+#. type: =item
+#: colobot.pod:31
+msgid "B<-graphics> I<default>|I<auto>|I<opengl>|I<gl14>|I<gl21>|I<gl33>"
+msgstr "B<-graphics> I<default>|I<auto>|I<opengl>|I<gl14>|I<gl21>|I<gl33>"
+
+#. type: textblock
+#: colobot.pod:33
+msgid "Changes graphics device"
+msgstr "Cambiar gráficos de dispositivo"
+
+#. type: =item
+#: colobot.pod:35
+msgid "B<-glversion> I<default>|I<#.#>"
+msgstr "B<-glversion> I<default>|I<#.#>"
+
+#. type: textblock
+#: colobot.pod:37
+msgid "Sets OpenGL context version to use."
+msgstr "Configurar versión de contexto OpenGL a usar"
+
+#. type: =item
+#: colobot.pod:39
+msgid "B<-glprofile> I<default>|I<core>|I<compatibility>|I<opengles>"
+msgstr "B<-glprofile> I<default>|I<core>|I<compatibility>|I<opengles>"
+
+#. type: textblock
+#: colobot.pod:41
+msgid "Sets OpenGL context profile to use."
+msgstr "Configurar perfil de contexto OpenGL a usar"
+
+#. type: =head1
+#: colobot.pod:45
+msgid "RUNTIME PATH OVERRIDES"
+msgstr "SOBREESCRIBIR RUTAS DE EJECUCIÓN"
+
+#. type: =item
+#: colobot.pod:49
+msgid "B<-langdir> F</path/to/lang/>"
+msgstr "B<-langdir> F</path/to/lang/>"
+
+#. type: textblock
+#: colobot.pod:51
+msgid "Set custom language directory path"
+msgstr "Configurar ruta de lenguaje personalizado"
+
+#. type: =item
+#: colobot.pod:53
+msgid "B<-datadir> F</path/to/data/>"
+msgstr "B<-datadir> F</path/to/data/>"
+
+#. type: textblock
+#: colobot.pod:55
+msgid "Set custom data directory path"
+msgstr "Configurar ruta de datos personalizado"
+
+#. type: =item
+#: colobot.pod:57
+msgid "B<-savedir> F</path/to/save/>"
+msgstr "B<-savedir> F</path/to/save/>"
+
+#. type: textblock
+#: colobot.pod:59
+msgid "Set custom save directory path (must be writable)"
+msgstr "Configurar ruta de guardados personalizados (debe ser escribible)"
+
+#. type: =item
+#: colobot.pod:61
+msgid "B<-mod> F</path/to/mods/>"
+msgstr "B<-mod> F</path/to/mods/>"
+
+#. type: textblock
+#: colobot.pod:63
+msgid "Set datadir mod path"
+msgstr "Colocar ruta datos de mod"
+
+#. type: =head1
+#: colobot.pod:67
+msgid "DEBUG OPTIONS"
+msgstr "OPCIONES DE DEPURACIÓN"
+
+#. type: =item
+#: colobot.pod:71
+msgid "B<-loglevel> I<trace>|I<debug>|I<info>|I<warn>|I<error>|I<none>."
+msgstr "B<-loglevel> I<trace>|I<debug>|I<info>|I<warn>|I<error>|I<none>."
+
+#. type: textblock
+#: colobot.pod:73
+msgid "Set log level."
+msgstr "Configurar nivel de registro."
+
+#. type: =item
+#: colobot.pod:75
+msgid "B<-debug> I<all>|I<event>|I<models>|..."
+msgstr "B<-debug> I<all>|I<event>|I<models>|..."
+
+#. type: textblock
+#: colobot.pod:77
+msgid ""
+"Enable debug mode (more info printed in logs). Possible values are as "
+"follows, as well as any comma-separated combination"
+msgstr ""
+"Activar modo depuración (más info en registros). Posibles valores son"
+"los siguientes, también separados por comas"
+
+#. type: =item
+#: colobot.pod:81
+msgid "sys_events"
+msgstr "sys_events"
+
+#. type: textblock
+#: colobot.pod:83
+msgid "System events"
+msgstr "Eventos del sistema"
+
+#. type: =item
+#: colobot.pod:85
+msgid "update_events"
+msgstr "update_events"
+
+#. type: textblock
+#: colobot.pod:87
+msgid "Update events"
+msgstr "Actualizar eventos"
+
+#. type: =item
+#: colobot.pod:89
+msgid "app_events"
+msgstr "app_events"
+
+#. type: textblock
+#: colobot.pod:91
+msgid "Application events"
+msgstr "Eventos de aplicación"
+
+#. type: =item
+#: colobot.pod:93
+msgid "events"
+msgstr "events"
+
+#. type: textblock
+#: colobot.pod:95
+msgid "All above events"
+msgstr "Todos los eventos anteriores"
+
+#. type: =item
+#: colobot.pod:97
+msgid "models"
+msgstr "models"
+
+#. type: textblock
+#: colobot.pod:99
+msgid "Models-related debugging"
+msgstr "Depuración de modelos-relacionados"
+
+#. type: =item
+#: colobot.pod:101
+msgid "all"
+msgstr "all"
+
+#. type: textblock
+#: colobot.pod:103
+msgid "All above debugging statements"
+msgstr "Todas las sentencias de depuración anteriores"
+
+#. type: =item
+#: colobot.pod:107
+msgid "B<-headless>"
+msgstr "B<-headless>"
+
+#. type: textblock
+#: colobot.pod:109
+msgid "Run in headless mode - disables graphics, sound and user interaction"
+msgstr "Ejecutar en modo headless - desactiva gráficos, sonido e interacción"
+
+#. type: =item
+#: colobot.pod:111
+msgid "B<-runscene> I<scenecodename>"
+msgstr "B<-runscene> I<scenecodename>"
+
+#. type: textblock
+#: colobot.pod:113
+msgid "Run given scene on start (skip menus)"
+msgstr "Ejecutar escena dada a comienzo (saltar menús)"
+
+#. type: =item
+#: colobot.pod:115
+msgid "B<-scenetest>"
+msgstr "B<-scenetest>"
+
+#. type: textblock
+#: colobot.pod:117
+msgid "Win every mission right after it's loaded"
+msgstr "Ganar cada misión trás ser cargada"
+
+#. type: =head1
+#: colobot.pod:121
+msgid "ENVIRONMENT"
+msgstr "AMBIENTE"
+
+#. type: =item
+#: colobot.pod:125
+msgid "LC_MESSAGES"
+msgstr "LC_MESSAGES"
+
+#. type: textblock
+#: colobot.pod:127
+msgid "Used to determine the runtime language."
+msgstr "Usado para determinar el lenguaje en ejecución."
+
+#. type: =head1
+#: colobot.pod:131
+msgid "AUTHOR"
+msgstr "AUTOR"
+
+#. type: textblock
+#: colobot.pod:133
+msgid "This manpage was written by Didier Raboud <S<odyx@debian.org>>."
+msgstr "Este manual fue escrito po Didier Raboud <S<odyx@debian.org>>."
