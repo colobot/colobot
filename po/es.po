@@ -1,0 +1,2014 @@
+# Pacosf <pacosoftfree@protonmail.com> 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: Colobot 0.2.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: pacosf \n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid " or "
+msgstr " o "
+
+msgid "\" [ \" expected"
+msgstr "Se esperaba \" [ \""
+
+msgid "\" ] \" missing"
+msgstr "Falta \" ] \""
+
+#, c-format
+msgid "%s: %d pts"
+msgstr "%s: %d puntos"
+
+msgid "+\\Missions with bonus content and optional challenges"
+msgstr "+\\Misiones con contenido adicional y retos opcionales"
+
+msgid "..behind"
+msgstr "..detrás"
+
+msgid "..in front"
+msgstr "..en frente"
+
+msgid "..power cell"
+msgstr "..batería"
+
+msgid "1) First click on the key you want to redefine."
+msgstr "1) Primero click en la tecla que quieres redefinir."
+
+msgid "2) Then press the key you want to use instead."
+msgstr "2) A continuación pulsa la tecla que la reemplazará."
+
+msgid "<<  Back  \\Back to the previous screen"
+msgstr "<< Volver  \\Volver a la pantalla previa"
+
+msgid "<<< Sorry; mission failed >>>"
+msgstr "<<< Lo siento; has fallado tu misión >>>"
+
+#, c-format
+msgid "<<< Team %s finished! >>>"
+msgstr "<<< ¡Equipo %s terminado! >>>"
+
+#, c-format
+msgid "<<< Team %s lost! >>>"
+msgstr "<<< ¡Equipo %s perdido! >>>"
+
+#, c-format
+msgid "<<< Team %s recieved %d points >>>"
+msgstr "<<< Equipo %s recibido %d puntos >>>"
+
+msgid "<<< Well done; mission accomplished >>>"
+msgstr "<<< Bien hecho, misión cumplida >>>"
+
+msgid "A label must be followed by \"for\"; \"while\"; \"do\" or \"switch\""
+msgstr "Una etiqueta debe seguir a un \"for\"; \"while\"; \"do\" o \"switch\""
+
+msgid "A variable can not be declared twice"
+msgstr "Una variable no se puede declarar dos veces"
+
+msgid "Abort\\Abort the current mission"
+msgstr "Abortar\\Abortar la misión actual"
+
+msgid "Access beyond array limit"
+msgstr "Acceso a array fuera de límite"
+
+msgid "Access to solution\\Shows the solution (detailed instructions for missions)"
+msgstr "Acceder a solución\\Mostrar solución (instr. detalladas para misión)"
+
+msgid "Access to solutions\\Show program \"4: Solution\" in the exercises"
+msgstr "Acceder a soluciones\\Mostrar programa \"4: Solución\" en ejercicios"
+
+msgid "Add new program"
+msgstr "Añadir nuevo programa"
+
+msgid "Alien Queen"
+msgstr "Reina Alien"
+
+msgid "Alien Queen killed"
+msgstr "Reina Alien asesinada"
+
+msgid "Already carrying something"
+msgstr "Ya estas cargando algo"
+
+msgid "Alternative camera mode\\Move sideways instead of rotating (in free camera)"
+msgstr "Modo cámara alternativa\\Despl. cámara en vez de rotarla (cámara libre)"
+
+msgid "Ambiguous call to overloaded function"
+msgstr "llamada ambigua a función sobrecargada"
+
+msgid "Analysis already performed"
+msgstr "Análisis ya realizado"
+
+msgid "Analysis performed"
+msgstr "Análisis ejecutado"
+
+msgid "Anisotropy level\\Anisotropy level"
+msgstr "Nivel anisotrópico\\Nivel anisotrópic"
+
+msgid "Ant"
+msgstr "Hormiga"
+
+msgid "Ant fatally wounded"
+msgstr "Hormiga moribunda"
+
+msgid "Appearance\\Choose your appearance"
+msgstr "Apariencia\\Elegir tu apariencia"
+
+msgid "Apply changes\\Activates the changed settings"
+msgstr "Aplicar cambios\\Confirmar los cambios en la configuración"
+
+msgid "Apply\\Apply the current mod configuration"
+msgstr "Aplicar\\Aplicar la configuración de mod actual"
+
+msgid "Appropriate constructor missing"
+msgstr "Falta constructor adecuado"
+
+msgid "Assignment impossible"
+msgstr "Asignación imposible"
+
+msgid "Autolab"
+msgstr "Autolaboratorio"
+
+msgid "Automatic indent\\When program editing"
+msgstr "Indentado automático\\Al editar un programa"
+
+msgid "Autosave interval\\How often your game will autosave"
+msgstr "Tiempo entre ellos\\Cada cuanto tiempo se guarda automáticamente"
+
+msgid "Autosave slots\\How many autosave slots you'll have"
+msgstr "Número\\Número de autoguardados a usar"
+
+msgid "Autosave\\Enables autosave"
+msgstr "Autoguardados\\Activar autoguardados"
+
+msgid "Back"
+msgstr "Atrás"
+
+msgid "Background sound:\\Volume of audio tracks"
+msgstr "Sonidos de fondo:\\Volumen de pistas de audio"
+
+msgid "Backward (\\key down;)"
+msgstr "Atrás (\\key down;)"
+
+msgid "Backward\\Moves backward"
+msgstr "Atrás\\Mover hacia atrás"
+
+msgid "Bad argument for \"new\""
+msgstr "Argumento incorrecto para \"new\""
+
+msgid "Big indent\\Indent 2 or 4 spaces per level defined by braces"
+msgstr "Mayor indentado\\Indentar 2 o 4 espacios por nivel de llaves"
+
+msgid "Black box"
+msgstr "Caja negra"
+
+msgid "Blood\\Display blood when the astronaut is hit"
+msgstr "Sangre\\Mostrar sangre cuando el astronauta sea golpeado"
+
+msgid "Blue"
+msgstr "Azul"
+
+msgid "Blue flag"
+msgstr "Bandera azul"
+
+msgid "Bot destroyed"
+msgstr "Bot destruido"
+
+msgid "Bot factory"
+msgstr "Fábrica de bots"
+
+msgid "Build (\\key action;)"
+msgstr "Construir (\\key action;)"
+
+msgid "Build a bot factory"
+msgstr "Construir fábrica de bots"
+
+msgid "Build a converter"
+msgstr "Construir convertidor"
+
+msgid "Build a defense tower"
+msgstr "Construir torreta"
+
+msgid "Build a derrick"
+msgstr "Construir perforadora"
+
+msgid "Build a exchange post"
+msgstr "Construir intercambiador"
+
+msgid "Build a legged builder"
+msgstr "Construir constructor a patas"
+
+msgid "Build a legged grabber"
+msgstr "Construir cargador a patas"
+
+msgid "Build a legged orga shooter"
+msgstr "Construir tirador orga a patas"
+
+msgid "Build a legged shooter"
+msgstr "Construir tirador a patas"
+
+msgid "Build a legged sniffer"
+msgstr "Construir rastreador a patas"
+
+msgid "Build a lightning conductor"
+msgstr "Construir conductor"
+
+msgid "Build a nuclear power plant"
+msgstr "Construir planta de energía nuclear"
+
+msgid "Build a phazer shooter"
+msgstr "Construir un tirador phazer"
+
+msgid "Build a power cell factory"
+msgstr "Construir fábrica de baterías"
+
+msgid "Build a power station"
+msgstr "Construir estación de recarga"
+
+msgid "Build a radar station"
+msgstr "Construir radar"
+
+msgid "Build a recycler"
+msgstr "Construir reciclador"
+
+msgid "Build a repair center"
+msgstr "Construir taller"
+
+msgid "Build a research center"
+msgstr "Construir centro investigador"
+
+msgid "Build a shielder"
+msgstr "Construir un escudador"
+
+msgid "Build a subber"
+msgstr "Construir un sub"
+
+msgid "Build a target bot"
+msgstr "Construir objetivo bot"
+
+msgid "Build a thumper"
+msgstr "Construir un martillador"
+
+msgid "Build a tracked builder"
+msgstr "Construir constructor oruga"
+
+msgid "Build a tracked grabber"
+msgstr "Construir cargador oruga"
+
+msgid "Build a tracked orga shooter"
+msgstr "Construir tirador orga oruga"
+
+msgid "Build a tracked shooter"
+msgstr "Construir tirador oruga"
+
+msgid "Build a tracked sniffer"
+msgstr "Construir rastreador oruga"
+
+msgid "Build a vault"
+msgstr "Construir refugio"
+
+msgid "Build a wheeled builder"
+msgstr "Construir constructor rodante"
+
+msgid "Build a wheeled grabber"
+msgstr "Construir cargador rodante"
+
+msgid "Build a wheeled orga shooter"
+msgstr "Construir tirador orga rodante"
+
+msgid "Build a wheeled shooter"
+msgstr "Construir tirador rodante"
+
+msgid "Build a wheeled sniffer"
+msgstr "Construir rastreador rodante"
+
+msgid "Build a winged builder"
+msgstr "Construir constructor volador"
+
+msgid "Build a winged grabber"
+msgstr "Construir cargador volador"
+
+msgid "Build a winged orga shooter"
+msgstr "Construir tirador orga volador"
+
+msgid "Build a winged shooter"
+msgstr "Construir tirador volador"
+
+msgid "Build a winged sniffer"
+msgstr "Construir rastreador volador"
+
+msgid "Build an autolab"
+msgstr "Construir autolaboratorio"
+
+msgid "Building completed"
+msgstr "Construcción completada"
+
+msgid "Building destroyed"
+msgstr "Edificio destruido"
+
+msgid "Button %1"
+msgstr "Botón %1"
+
+msgid "Calling an unknown function"
+msgstr "Llamando a una función desconocida"
+
+msgid "Camera (\\key camera;)"
+msgstr "Cámara (\\key camera;)"
+
+msgid "Camera back\\Moves the camera backward"
+msgstr "Alejar cámara\\Mover la cámara hacia atrás"
+
+msgid "Camera border scrolling\\Scrolling when the mouse touches right or left border"
+msgstr "Despl. en borde de ventana\\Desplazar cuando ratón toque borde der-izq"
+
+msgid "Camera closer\\Moves the camera forward"
+msgstr "Acercar cámara\\Mover la cámara hacia adelante"
+
+msgid "Camera down\\Turns the camera down"
+msgstr "Cámara abajo\\Gira cámara hacia abajo"
+
+msgid "Camera left\\Turns the camera left"
+msgstr "Cámara izq.\\Gira la cámara hacia la izquierda"
+
+msgid "Camera right\\Turns the camera right"
+msgstr "Cámara der.\\Gira la cámara hacia la derecha"
+
+msgid "Camera up\\Turns the camera up"
+msgstr "Cámara arriba\\Gira cámara hacia arriba"
+
+msgid "Can not produce not researched object"
+msgstr "No se puede producir el objeto investigado"
+
+msgid "Can not produce this object in this mission"
+msgstr "No se puede producir este objeto en esta misión"
+
+msgid "Can't open file"
+msgstr "No se puede abrir archivo"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cancel\\Cancel all changes"
+msgstr "Cancelar\\Cancelar todos los cambios"
+
+msgid "Challenges"
+msgstr "Retos"
+
+msgid "Challenges in the chapter:"
+msgstr "Retos en el capítulo:"
+
+msgid "Challenges\\Programming challenges"
+msgstr "Retos\\Retos de programación"
+
+msgid "Change camera\\Switches between onboard camera and following camera"
+msgstr "Cambiar cámara\\Alterna entre la cámara de abordo y la de seguimiento"
+
+msgid "Change player\\Change player"
+msgstr "Cambio jugador\\Cambiar de jugador"
+
+msgid "Changes"
+msgstr "Cambios"
+
+msgid "Chapters:"
+msgstr "Capítulos"
+
+msgid "Cheat console\\Show cheat console"
+msgstr "Consola de trucos\\Muestra la consola de trucos"
+
+msgid "Checkpoint"
+msgstr "Punto de control"
+
+msgid "Class name expected"
+msgstr "Se esperaba un nombre de clase"
+
+msgid "Climb\\Increases the power of the jet"
+msgstr "Ascender\\Incrementa la energía delimpulsor"
+
+msgid "Clone program"
+msgstr "Clonar programa"
+
+msgid "Clone selected program"
+msgstr "Clonar programa seleccionado"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Closing bracket missing"
+msgstr "Falta paréntesis ... de cerrado"
+
+msgid "Code battle"
+msgstr "Batalla código"
+
+msgid "Code battles"
+msgstr "Batallas código"
+
+msgid "Code battles\\Program your robot to be the best of them all!"
+msgstr "Batallas código\\¡Programa tu robot para vencer a todos los demás!"
+
+msgid "Colobot rules!"
+msgstr "¡Colobot manda!"
+
+msgid "Colobot: Gold Edition"
+msgstr "Colobot: Edición Oro"
+
+msgid "Command line"
+msgstr "Linea de comandos"
+
+msgid "Compilation ok (0 errors)"
+msgstr "Compilación sin problemas (0 errores)"
+
+msgid "Compile"
+msgstr "Compilar"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Continue\\Continue the current mission"
+msgstr "Continuar\\Continuar la misión actual"
+
+msgid "Controls\\Keyboard, joystick and mouse settings"
+msgstr "Controles\\Configuración de teclado, joystick y ratón"
+
+msgid "Converts ore to titanium"
+msgstr "Convertir mineral a titanio"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copy (Ctrl+C)"
+msgstr "Copiar (Ctrl+C)"
+
+msgid "Could not open the file explorer!"
+msgstr "¡No se pudo abrir el explorador de archivos!"
+
+msgid "Could not open the web browser!"
+msgstr "¡No se pudo abrir el navegador web!"
+
+msgid "Current mission saved"
+msgstr "Misión actual guardada"
+
+msgid "Custom levels:"
+msgstr "Niveles custom"
+
+msgid "Custom levels\\Levels from mods created by the users"
+msgstr "Niveles custom\\Niveles de mods creados por los usuarios"
+
+msgid "Customize your appearance"
+msgstr "Personaliza tu apariencia"
+
+msgid "Cut (Ctrl+X)"
+msgstr "Cortar (Ctrl+X)"
+
+msgid "Defense tower"
+msgstr "Torreta"
+
+msgid "Delete mark"
+msgstr "Eliminar marca"
+
+msgid "Delete player\\Deletes the player from the list"
+msgstr "Eliminar jugador\\Elimina el jugador de la lista"
+
+msgid "Delete\\Deletes the selected file"
+msgstr "Borrar\\Borrar el archivo seleccionado"
+
+msgid "Derrick"
+msgstr "Perforador"
+
+msgid "Descend\\Reduces the power of the jet"
+msgstr "Descender\\Reduce la energía del impulsor"
+
+msgid "Description:"
+msgstr "Descripción:"
+
+msgid "Destroy"
+msgstr "Destruir"
+
+msgid "Destroy the building"
+msgstr "Destruir edificio"
+
+msgid "Destroyer"
+msgstr "Destructor"
+
+msgid "Device\\Driver and resolution settings"
+msgstr "Dispositivo\\Configuración de resolución y driver"
+
+msgid "Disable\\Disable the selected mod"
+msgstr "Desactivar\\Desactivar mod seleccionado"
+
+msgid "Dividing by zero"
+msgstr "División por zero"
+
+msgid "Do you really want to destroy the selected building?"
+msgstr "¿Deseas destruir la construcción seleccionada?"
+
+#, c-format
+msgid "Do you want to delete %s's saved games?"
+msgstr "¿Quieres eliminar el juego guardado %s?"
+
+msgid "Doors blocked by a robot or another object"
+msgstr "Puertas bloqueadas por un robot u otro objeto"
+
+msgid "Down (\\key gdown;)"
+msgstr "Abajo (\\key gdown;)"
+
+msgid "Down\\Move the selected mod down so it's loaded later (mods may overwrite files from the mods above them)"
+msgstr "Bajar\\"
+
+msgid "Drawer bot"
+msgstr "Bot dibujante"
+
+msgid "Duplicate label in switch"
+msgstr "Etiqueta duplicada en el switch"
+
+msgid "Dust\\Dust and dirt on bots and buildings"
+msgstr "Polvo\\Polvo y suciedad en los bots y edificios"
+
+msgid "Dynamic lighting\\Mobile light sources"
+msgstr "Iluminación dinámica\\Fuentes de luz moviles"
+
+msgid "Dynamic shadows ++\\Dynamic shadows + self shadowing"
+msgstr "Somb. dinámicas ++\\Sombras dinámicas + autosombreado"
+
+msgid "Dynamic shadows\\Beautiful shadows!"
+msgstr "Somb. dinámicas\\¡Sombras bonitas!"
+
+msgid "Edit the selected program"
+msgstr "Editar programa seleccionado"
+
+msgid "Egg"
+msgstr "Huevo"
+
+msgid "Empty character constant"
+msgstr "Constante caráter vacío"
+
+msgid "Enable\\Enable the selected mod"
+msgstr "Activar\\Activar mod seleccionado"
+
+msgid "End of block missing"
+msgstr "Falta final de bloque '}'"
+
+msgid "Energy deposit (site for power station)"
+msgstr "Depósito de energía (lugar para estación eléctrica"
+
+msgid "Energy level"
+msgstr "Nivel de energía"
+
+msgid "Engineer"
+msgstr "Ingeniero"
+
+msgid "Error in instruction move"
+msgstr "Error en instrucción de movimiento"
+
+msgid "Execute the selected program"
+msgstr "Ejecutar programa seleccionado"
+
+msgid "Execute/stop"
+msgstr "Ejecutar/parar"
+
+msgid "Exercises in the chapter:"
+msgstr "Ejercicios en el capítulo"
+
+msgid "Exercises\\Programming exercises"
+msgstr "Ejercicios\\Ejercicios de programación"
+
+msgid "Explode (\\key action;)"
+msgstr "Explotar (\\key action;)"
+
+msgid "Explosive"
+msgstr "Explosivo"
+
+msgid "Expression expected after ="
+msgstr "Se esperaba expresión trás ="
+
+msgid "Extend shield (\\key action;)"
+msgstr "Extender escudo (\\key action;)"
+
+msgid "Eyeglasses:"
+msgstr "Gafas:"
+
+msgid "Face type:"
+msgstr "Tipo de Cara:"
+
+msgid "File not open"
+msgstr "Archivo no abierto"
+
+msgid "Filename:"
+msgstr "Archivo:"
+
+msgid "Film sequences\\Films before and after the missions"
+msgstr "Sequencias de película\\Películas antes y despues de las misiones"
+
+msgid "Finish"
+msgstr "Final"
+
+msgid "Fixed mine"
+msgstr "Mina anclada"
+
+msgid "Flat ground not large enough"
+msgstr "Terreno no suficientemente amplio"
+
+msgid "Fog\\Fog"
+msgstr "Niebla\\Niebla"
+
+msgid "Folder:"
+msgstr "Directorio:"
+
+#, c-format
+msgid "Folder: %s"
+msgstr "Directorio: %s"
+
+msgid "Font size"
+msgstr "Tamaño de fuente"
+
+msgid "Forward"
+msgstr "Adelante"
+
+msgid "Forward (\\key up;)"
+msgstr "Adelante (\\key up;)"
+
+msgid "Forward\\Moves forward"
+msgstr "Adelante\\Mover hacia delante"
+
+msgid "Found a site for a derrick"
+msgstr "Encontrado lugar para perforadora"
+
+msgid "Found a site for power station"
+msgstr "Encontrado lugar para estación de energía"
+
+msgid "Found key A (site for derrick)"
+msgstr "Encontrada clave A (sitio para perforadora)"
+
+msgid "Found key B (site for derrick)"
+msgstr "Encontrada clave B (sitio para perforadora)"
+
+msgid "Found key C (site for derrick)"
+msgstr "Encontrada clave C (sitio para perforadora)"
+
+msgid "Found key D (site for derrick)"
+msgstr "Encontrada clave D (sitio para perforadora)"
+
+msgid "Free game"
+msgstr "Juego simple"
+
+msgid "Free game on this planet:"
+msgstr "Jugar simple en este planeta:"
+
+msgid "Free game\\Free game without a specific goal"
+msgstr "Juego simple\\Juego simple sin una meta específica"
+
+msgid "Full screen\\Full screen or window mode"
+msgstr "Pantalla completa\\Pantalla completa o en ventana"
+
+msgid "Function already exists"
+msgstr "Ya existe una función con ese nombre"
+
+msgid "Function name missing"
+msgstr "Falta el nombre de la función"
+
+msgid "Function needs return type \"void\""
+msgstr "La función necesita devolvel el tipo \"void\""
+
+msgid "Game speed"
+msgstr "Vel. de juego"
+
+msgid "Game\\Game settings"
+msgstr "Juego\\Configuración de juego"
+
+msgid "Gantry crane"
+msgstr "Grua"
+
+msgid "Generating"
+msgstr "Generando"
+
+msgid "Gold Edition development by:"
+msgstr "Edición Oro desarrollada por:"
+
+msgid "Goto: destination occupied"
+msgstr "Ir a: destino ocupado"
+
+msgid "Goto: inaccessible destination"
+msgstr "Ir a: destino inalcanzable"
+
+msgid "Grab or drop (\\key action;)"
+msgstr "Agarrar o soltar (\\key action;)"
+
+msgid "Graphics\\Graphics settings"
+msgstr "Gráficos\\Configuración de gráficos"
+
+msgid "Green"
+msgstr "Verde"
+
+msgid "Green flag"
+msgstr "Bandera verde"
+
+msgid "Ground not flat enough"
+msgstr "Terreno no suficientemente plano"
+
+msgid "Hair color:"
+msgstr "Color de pelo:"
+
+msgid "Head\\Face and hair"
+msgstr "Cabeza\\Cara y pelo"
+
+msgid "Help about selected object"
+msgstr "Ayuda de objeto seleccionado"
+
+msgid "Help balloons\\Explain the function of the buttons"
+msgstr "Globos de ayuda\\Explicar la función de los botones"
+
+msgid "Hex value out of range"
+msgstr "Valor hexadecimal fuera de rango"
+
+msgid "Higher speed\\Doubles speed"
+msgstr "Aumentar velocidad\\Doblas la velocidad"
+
+msgid "Highest\\Highest graphic quality (lowest frame rate)"
+msgstr "Superior\\Calidad gráfica más alta (fps más bajos)"
+
+msgid "Home"
+msgstr "A casa"
+
+msgid "Houston Mission Control"
+msgstr "Control de Misión de Houston"
+
+msgid "Illegal object"
+msgstr "Objeto ilegal"
+
+msgid "Impossible under water"
+msgstr "Imposible bajo el agua"
+
+msgid "Impossible when carrying an object"
+msgstr "Imposible cuando se lleva un objeto"
+
+msgid "Impossible when flying"
+msgstr "Imposible al volar"
+
+msgid "Impossible when moving"
+msgstr "Imposible en movimiento"
+
+msgid "Impossible when swimming"
+msgstr "Imposible mientras se nada"
+
+msgid "Inappropriate bot"
+msgstr "Bot inadecuado"
+
+msgid "Inappropriate cell type"
+msgstr "Tipo de batería inadecuada"
+
+msgid "Inappropriate object"
+msgstr "Objeto inadecuado"
+
+msgid "Inappropriate sample"
+msgstr "Muestras inadecuadas"
+
+msgid "Incorrect index type"
+msgstr "Tipo de indice incorrecto"
+
+msgid "Infected by a virus; temporarily out of order"
+msgstr "Infectado por un virus; temporalmente desactivado"
+
+msgid "Information exchange post"
+msgstr "Intercambiador"
+
+msgid "Information:"
+msgstr "Información"
+
+msgid "Instruction \"break\" outside a loop"
+msgstr "Instrucción \"break\" fuera de bucle"
+
+msgid "Instruction \"case\" missing"
+msgstr "Falta instrucción \"case\""
+
+msgid "Instruction \"case\" outside a block \"switch\""
+msgstr "Instrucción \"case\" fuera de bloque \"switch\""
+
+msgid "Instruction \"else\" without corresponding \"if\""
+msgstr "Instrucciones \"else\" sin su correspondiente \"if\""
+
+msgid "Instructions (\\key help;)"
+msgstr "Instrucciones (\\key help;)"
+
+msgid "Instructions after the final closing brace"
+msgstr "Instrucciones fuera de la llave final"
+
+msgid "Instructions for the mission (\\key help;)"
+msgstr "Instrucciones para la misión (\\key help;)"
+
+msgid "Instructions from Houston"
+msgstr "Instrucciones de Houston"
+
+msgid "Instructions\\Shows the instructions for the current mission"
+msgstr "Instrucciones\\Muestra las instrucciones para la misión actual"
+
+msgid "Internal error - tell the developers"
+msgstr "Error interno - comentar a desarrolladores"
+
+msgid "Invalid universal character name"
+msgstr "Nombre de carácter universal inválido"
+
+msgid "Invert\\Invert values on this axis"
+msgstr "Invertir\\Invertir los valor de este eje"
+
+msgid "Jet temperature"
+msgstr "Temp. propulsor"
+
+msgid "Key A"
+msgstr "Clave A"
+
+msgid "Key B"
+msgstr "Clave B"
+
+msgid "Key C"
+msgstr "Clave C"
+
+msgid "Key D"
+msgstr "Clave D"
+
+msgid "Keyword \"while\" missing"
+msgstr "\"while\" no encontrado"
+
+msgid "Keyword help(\\key cbot;)"
+msgstr "Ayuda de Palabraclave (\\key cbot;)"
+
+msgid "LOADING"
+msgstr "CARGANDO"
+
+msgid "Legged builder"
+msgstr "Constructor a patas"
+
+msgid "Legged grabber"
+msgstr "Cargador a patas"
+
+msgid "Legged orga shooter"
+msgstr "Tirador orga a patas"
+
+msgid "Legged shooter"
+msgstr "Tirador a patas"
+
+msgid "Legged sniffer"
+msgstr "Rastreador a patas"
+
+msgid "Levels in this chapter:"
+msgstr "Niveles en este capítulos"
+
+msgid "Lightning conductor"
+msgstr "Conductor eléctrico"
+
+msgid "List of objects"
+msgstr "Lista de objetos"
+
+msgid "List of saved missions"
+msgstr "Lista de misiones guardadas"
+
+msgid "Load a saved mission"
+msgstr "Cargar guardado de misión"
+
+msgid "Load\\Load a saved mission"
+msgstr "Cargar\\Cargar un guardado de misión"
+
+msgid "Load\\Loads the selected mission"
+msgstr "Cargar\\Cargar la misión seleccionada"
+
+msgid "Loading basic level settings"
+msgstr "Cargando configuración de nivel básico"
+
+msgid "Loading finished!"
+msgstr "¡Cargado terminado!"
+
+msgid "Loading music"
+msgstr "Cargando música"
+
+msgid "Loading objects"
+msgstr "Cargando objetos"
+
+msgid "Loading terrain"
+msgstr "Cargando terreno"
+
+msgid "Lower speed\\Decrease speed by half"
+msgstr "Reducir velocidad\\Reduce la velocidad a la mitad"
+
+msgid "Lowest\\Minimum graphic quality (highest frame rate)"
+msgstr "Inferior\\Calidad gráfica mínima (fps más altos)"
+
+msgid "Lunar Roving Vehicle"
+msgstr "Vehículo de Exploración Lunar"
+
+msgid "MSAA\\Multisample anti-aliasing"
+msgstr "MSAA\\Antialiasing multimuestreo"
+
+msgid "Maximize"
+msgstr "Maximizar"
+
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgid "Mipmap level\\Mipmap level"
+msgstr "Nivel de mipmap\\Nivel de mipmap"
+
+msgid "Missing end quote"
+msgstr "Falta fin de comillas"
+
+msgid "Missing hex digits after escape sequence"
+msgstr "Falta digitos hexadecimales trás secuencia de escape"
+
+msgid "Mission name"
+msgstr "Nombre de misión"
+
+msgid "Missions"
+msgstr "Misiones"
+
+msgid "Missions on this planet:"
+msgstr "Misiones en planeta:"
+
+msgid "Missions+"
+msgstr "Misiones+"
+
+msgid "Missions\\Select mission"
+msgstr "Misiones\\Seleccionar misión"
+
+msgid "Mods"
+msgstr "Mods"
+
+msgid "Mods:"
+msgstr "Mods:"
+
+msgid "Mods\\Mod manager"
+msgstr "Mods\\Gestor de mods"
+
+msgid "Mouse inversion X\\Inversion of the scrolling direction on the X axis"
+msgstr "Invertir eje X de ratón\\Invertir dirección de desplazamiento en eje X"
+
+msgid "Mouse inversion Y\\Inversion of the scrolling direction on the Y axis"
+msgstr "Invertir eje Y de ratón\\Invertir dirección de desplazamiento en eje Y"
+
+msgid "Move selected program down"
+msgstr "Mover hacia abajo programa seleccionado"
+
+msgid "Move selected program up"
+msgstr "Mover hacia arriba programa seleccionado"
+
+msgid "Mute sounds in background\\Mute all game sounds when the window is unfocused"
+msgstr "Silenciar en segundo plano\\Silenciar todo cuando la ventana pierda el foco"
+
+msgid "Mute\\No sound"
+msgstr "Silenciar\\Sin sonidos"
+
+msgid "Name:"
+msgstr "Nombre:"
+
+msgid "Negative value rejected by \"throw\""
+msgstr "Valor negativo rechazado por \"throw\""
+
+msgid "Nest"
+msgstr "Nido"
+
+msgid "New"
+msgstr "Nuevo"
+
+msgid "New ..."
+msgstr "Nuevo ..."
+
+msgid "New Folder"
+msgstr "Nuevo Directorio"
+
+msgid "New bot available"
+msgstr "Nuevo bot disponible"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Next object\\Selects the next object"
+msgstr "Siguente objeto\\Selecciona el siguiente objeto"
+
+msgid "No"
+msgstr "No"
+
+msgid "No changes."
+msgstr "Sin cambios."
+
+msgid "No description."
+msgstr "Sin descripción."
+
+msgid "No energy in the subsoil"
+msgstr "Sin energía en el subsuelo"
+
+msgid "No flag nearby"
+msgstr "Ninguna bandera cerca"
+
+msgid "No function running"
+msgstr "No hay función ejecutándose"
+
+msgid "No function with this name accepts this kind of parameter"
+msgstr "No se encuentra función capaz de aceptar este tipo de parámetro"
+
+msgid "No function with this name accepts this number of parameters"
+msgstr "No se encuntra función capaz de aceptar este número de parámetros"
+
+msgid "No information exchange post within range"
+msgstr "Sin information de intercambio en rango"
+
+msgid "No more energy"
+msgstr "No hay más energía"
+
+msgid "No ore in the subsoil"
+msgstr "No hay minerales en el subsuelo"
+
+msgid "No power cell"
+msgstr "Sin batería"
+
+msgid "No titanium"
+msgstr "Sin titanio"
+
+msgid "No titanium around"
+msgstr "No hay titanio alrededor"
+
+msgid "No titanium ore to convert"
+msgstr "No hay mineral de titanio a convertir"
+
+msgid "No titanium to transform"
+msgstr "Sin titanio que transformar"
+
+msgid "No uranium to transform"
+msgstr "Sin uranio que transformar"
+
+msgid "No userlevels installed!"
+msgstr "¡No hay instalados niveles de usuario!"
+
+msgid "Non-void function needs \"return;\""
+msgstr "Función no-void tiene que devolver \"return;\" un valor"
+
+msgid "Normal size"
+msgstr "Tamaño normal"
+
+msgid "Normal\\Normal graphic quality"
+msgstr "Normal\\Calidad gráfica normal"
+
+msgid "Normal\\Normal sound volume"
+msgstr "Normal\\Volumen de sonido normal"
+
+msgid "Not enough energy"
+msgstr "Falta energía"
+
+msgid "Not enough energy yet"
+msgstr "Todavía no hay suficiente energía"
+
+msgid "Not found anything to destroy"
+msgstr "Nada que destruir encontrado"
+
+msgid "Nothing to analyze"
+msgstr "Nada que analizar"
+
+msgid "Nothing to drop"
+msgstr "Nada que soltar"
+
+msgid "Nothing to grab"
+msgstr "Nada que agarrar"
+
+msgid "Nothing to recycle"
+msgstr "Nada que reciclar"
+
+msgid "Nuclear power cell"
+msgstr "Batería nuclear"
+
+msgid "Nuclear power cell available"
+msgstr "Batería nuclear disponible"
+
+msgid "Nuclear power station"
+msgstr "Estación elétrica nuclear"
+
+msgid "Number missing"
+msgstr "Falta número"
+
+msgid "Number of insects detected"
+msgstr "Número de insectos detectados"
+
+msgid "Number of particles\\Explosions, dust, reflections, etc."
+msgstr "Núm. partículas\\Explosiones, polvo, reflejos, etc."
+
+msgid "OK"
+msgstr "Confirmar"
+
+msgid "OK\\Choose the selected player"
+msgstr "Aceptar\\Elegir el jugador seleccionado"
+
+msgid "OK\\Close program editor and return to game"
+msgstr "Aceptar\\Cerrar editor de prog. y volver al juego"
+
+msgid "Object too close"
+msgstr "Objeto demasiado cercano"
+
+msgid "Octal value out of range"
+msgstr "Valor octal fuera de rango"
+
+msgid "One step"
+msgstr "Avanzar un paso"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open (Ctrl+O)"
+msgstr "Abrir (Ctrl+O)"
+
+msgid "Open Directory\\Open the mods directory"
+msgstr "Abrir Directorio\\Abrir directorio de mods"
+
+msgid "Opening brace missing"
+msgstr "Falta llave de apertura"
+
+msgid "Opening bracket missing"
+msgstr "Falta paréntesis ... de apertura"
+
+msgid "Operation impossible with value \"nan\""
+msgstr "Operación imposible con el valor \"nan\""
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Options\\Preferences"
+msgstr "Opciones\\Preferencias"
+
+msgid "Organic matter"
+msgstr "Materia Orgánica"
+
+msgid "Origin of last message\\Shows where the last message was sent from"
+msgstr "Origen del último mensaje\\Muestra el lugar donde fue enviado el último mensaje"
+
+msgid "Original game developed by:"
+msgstr "Juego original desarrollado por:"
+
+msgid "Overwrite existing file?"
+msgstr "¿Sobreescribir archivo existente?"
+
+msgid "Parameters missing"
+msgstr "Faltan parámetros"
+
+msgid "Particles in the interface\\Steam clouds and sparks in the interface"
+msgstr "Partículas en la interfaz\\Nubes de vapor y chispas en la interfaz"
+
+msgid "Paste (Ctrl+V)"
+msgstr "Pegar (Ctrl+V)"
+
+msgid "Pause blur\\Blur the background on the pause screen"
+msgstr "Pausar difuminado\\Difuminar el fondo en la pantalla de pausa"
+
+msgid "Pause in background\\Pause the game when the window is unfocused"
+msgstr "Pausar en segundo plano\\Pausar juego cuando la ventana pierda el foco"
+
+msgid "Pause/continue"
+msgstr "Pausar/continuar"
+
+msgid "Pause\\Pause the game without opening menu"
+msgstr "Pausar\\Pausas el juego sin abrir el menú"
+
+msgid "Phazer shooter"
+msgstr "Tirador phazer"
+
+msgid "Photography"
+msgstr "Fotografía"
+
+msgid "Place occupied"
+msgstr "Lugar ocupado"
+
+msgid "Planets:"
+msgstr "Planetas"
+
+msgid "Plans for builder available"
+msgstr "Planos para constructor disponibles"
+
+msgid "Plans for defense tower available"
+msgstr "Planos para torreta disponibles"
+
+msgid "Plans for nuclear power plant available"
+msgstr "Planos para planta de energía nuclear disponibles"
+
+msgid "Plans for phazer shooter available"
+msgstr "Planos para phazer disponibles"
+
+msgid "Plans for shielder available"
+msgstr "Planos para escudador disponibles"
+
+msgid "Plans for shooter available"
+msgstr "Planos para tirador disponibles"
+
+msgid "Plans for thumper available"
+msgstr "Planos para martillador disponibles"
+
+msgid "Plans for tracked robots available"
+msgstr "Planos para robots oruga disponibles"
+
+msgid "Plant a flag"
+msgstr "Plantar bandera"
+
+msgid "Play\\Start mission!"
+msgstr "Jugar\\¡Comenzar misión!"
+
+msgid "Player"
+msgstr "Jugador"
+
+msgid "Player name"
+msgstr "Nombre jugador"
+
+msgid "Player's name"
+msgstr "Nombre jugador"
+
+msgid "Power cell"
+msgstr "Batería"
+
+msgid "Power cell available"
+msgstr "Batería disponible"
+
+msgid "Power cell factory"
+msgstr "Fábrica de baterías"
+
+msgid "Power station"
+msgstr "Estación Eléctrica"
+
+msgid "Practice bot"
+msgstr "Bot de práctica"
+
+msgid "Press \\key help; to read instructions on your SatCom"
+msgstr "Pulsa \\key help; para leer instrucciones del ComSat"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Previous object\\Selects the previous object"
+msgstr "Objeto previo\\Selecciona el objeto previo"
+
+msgid "Previous selection (\\key desel;)"
+msgstr "Selección previa (\\key desel;)"
+
+msgid "Private element"
+msgstr "Elemento privado"
+
+msgid "Private\\Private folder"
+msgstr "Privado\\Directorio privado"
+
+msgid "Processing level file"
+msgstr "Procesando nivel de archivo"
+
+msgid "Program cloned"
+msgstr "Programa clonado"
+
+msgid "Program editor"
+msgstr "Editor de programa"
+
+msgid "Program finished"
+msgstr "Programa finalizado"
+
+msgid "Program infected by a virus"
+msgstr "Programa infectado por un virus"
+
+msgid "Programming exercises"
+msgstr "Ejercicios de Programación"
+
+msgid "Programming help"
+msgstr "Ayuda de programación"
+
+msgid "Programming help (\\key prog;)"
+msgstr "Ayuda de programación (\\key prog;)"
+
+msgid "Programming help\\Gives more detailed help with programming"
+msgstr "Ayuda de programación\\Ayudas más detalladas con la programación"
+
+msgid "Programs dispatched by Houston"
+msgstr "Programas enviados por Houston"
+
+msgid "Public required"
+msgstr "Se requiere public"
+
+msgid "Public\\Common folder"
+msgstr "Público\\Directorio publico"
+
+msgid "Quake at explosions\\The screen shakes at explosions"
+msgstr "Temblor en explosiones\\La pantalla se mueve cuando algo explota"
+
+msgid "Quick load\\Immediately load game"
+msgstr "Autocargar\\Inmediatamente cargas el juego"
+
+msgid "Quick save\\Immediately save game"
+msgstr "Autoguardar\\Inmediatamente guardas el juego"
+
+msgid "Quicksave slot not found"
+msgstr "Hueco de guardado rápido no encontrado"
+
+msgid "Quit\\Quit Colobot: Gold Edition"
+msgstr "Salir\\Salir de Colobot: Edición Oro"
+
+msgid "Quit\\Quit the current mission or exercise"
+msgstr "Salir\\Salir de la misión o ejercicio actual"
+
+msgid "Radar station"
+msgstr "Radar"
+
+msgid "Read error"
+msgstr "Error de lectura"
+
+msgid "Recorder"
+msgstr "Grabadora"
+
+msgid "Recycle (\\key action;)"
+msgstr "Reciclar (\\key action;)"
+
+msgid "Recycler"
+msgstr "Reciclador"
+
+msgid "Red"
+msgstr "Rojo"
+
+msgid "Red flag"
+msgstr "Bandera roja"
+
+msgid "Reflections on the buttons \\Shiny buttons"
+msgstr "Reflejos en los botones\\Botones brillantes"
+
+msgid "Refresh\\Refresh the list of currently installed mods"
+msgstr "Refrescar\\Refresca la lista de mods instalados"
+
+msgid "Remains of Apollo mission"
+msgstr "Restos de misión Apollo"
+
+msgid "Remove a flag"
+msgstr "Eliminar bandera"
+
+msgid "Remove selected program"
+msgstr "Eliminar programa seleccionado"
+
+msgid "Render distance\\Maximum visibility"
+msgstr "Distancia visión\\Visibilidad máxima"
+
+msgid "Repair center"
+msgstr "Taller"
+
+msgid "Research center"
+msgstr "Centro investigador"
+
+msgid "Research program already performed"
+msgstr "Investigación ya en proceso"
+
+msgid "Research program completed"
+msgstr "Investigación completada"
+
+msgid "Reserved keyword of CBOT language"
+msgstr "Palabra clave reservada para el lenguage CBOT"
+
+msgid "Resolution"
+msgstr "Resolución"
+
+msgid "Resolution:"
+msgstr "Resolución:"
+
+msgid "Resources"
+msgstr "Recursos"
+
+msgid "Restart\\Restart the mission from the beginning"
+msgstr "Reiniciar\\Reiniciar la misión desde el inicio"
+
+msgid "Restoring CBot execution state"
+msgstr "Restaurando estado de ejecución CBot"
+
+msgid "Restoring saved objects"
+msgstr "Restaurando objetos guardados"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Return to start"
+msgstr "Volver a comienzo"
+
+msgid "Robbie"
+msgstr "Robbie"
+
+msgid "Ruin"
+msgstr "Ruina"
+
+msgid "Run research program for builder"
+msgstr "Investigar bot constructor"
+
+msgid "Run research program for defense tower"
+msgstr "Investigar torreta"
+
+msgid "Run research program for legged bots"
+msgstr "Investigar patas"
+
+msgid "Run research program for nuclear power"
+msgstr "Investigar energía nuclear"
+
+msgid "Run research program for orga shooter"
+msgstr "Investigar orga tirador"
+
+msgid "Run research program for phazer shooter"
+msgstr "Investigar tirador phazer"
+
+msgid "Run research program for shielder"
+msgstr "Investigar escudador"
+
+msgid "Run research program for shooter"
+msgstr "Investigar tirador"
+
+msgid "Run research program for target bot"
+msgstr "Investigar bot objetivo"
+
+msgid "Run research program for thumper"
+msgstr "Investigar martillador"
+
+msgid "Run research program for tracked bots"
+msgstr "Investigar oruga"
+
+msgid "Run research program for winged bots"
+msgstr "Investigar vuelo"
+
+msgid "SatCom"
+msgstr "ComSat"
+
+msgid "Satellite report"
+msgstr "Informe del Satélite"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save (Ctrl+S)"
+msgstr "Guardar (Ctrl+S)"
+
+msgid "Save the current mission"
+msgstr "Guardar misión actual"
+
+msgid "Save\\Save the current mission"
+msgstr "Guardar\\Guardar la misión actual"
+
+msgid "Save\\Saves the current mission"
+msgstr "Guardar\\Guardar la misión actual"
+
+msgid "Select Folder"
+msgstr "Seleccionar Directorio"
+
+msgid "Select the astronaut\\Selects the astronaut"
+msgstr "Seleccionar astronauta\\Seleccionar el astronauta"
+
+msgid "Semicolon terminator missing"
+msgstr "Falta ; de final de instrucción"
+
+msgid "Shadow resolution\\Higher means better range and quality, but slower"
+msgstr "Resolución de sombras\\Más alto, mejor rango y calidad pero más lento"
+
+msgid "Shield level"
+msgstr "Nivel de escudo"
+
+msgid "Shield radius"
+msgstr "Radio de Escudo"
+
+msgid "Shielder"
+msgstr "Escudador"
+
+msgid "Shoot (\\key action;)"
+msgstr "Disparar (\\key action;)"
+
+msgid "Show if the ground is flat"
+msgstr "Mostrar si el suelo esta nivelado"
+
+msgid "Show the place"
+msgstr "Mostrar lugar"
+
+msgid "Show the range"
+msgstr "Mostrar el rango"
+
+msgid "Show the solution"
+msgstr "Mostrar la solución"
+
+msgid "Sign \" : \" missing"
+msgstr "El signo \" : \" no se ha encontrado"
+
+msgid "Simple shadows\\Shadows spots on the ground"
+msgstr "Sombras simples\\Sombras en el suelo"
+
+msgid "Size 1"
+msgstr "Tamaño 1"
+
+msgid "Size 2"
+msgstr "Tamaño 2"
+
+msgid "Size 3"
+msgstr "Tamaño 3"
+
+msgid "Size 4"
+msgstr "Tamaño 4"
+
+msgid "Size 5"
+msgstr "Tamaño 5"
+
+msgid "Sniff (\\key action;)"
+msgstr "Rastrear (\\key action;)"
+
+msgid "Solution"
+msgstr "Solución"
+
+msgid "Sound effects:\\Volume of engines, voice, shooting, etc."
+msgstr "Efectos de sonido:\\Volumen de motores, voces, disparos, etc."
+
+msgid "Sound\\Music and game sound volume"
+msgstr "Sonido\\Volumen de música y sonidos del juego"
+
+msgid "Space Explorer\\Disables astronaut abilities"
+msgstr "Explorador\\Desactiva las habilidades del astronauta"
+
+msgid "Space Programmer\\Disables radio-control"
+msgstr "Programador\\Desactiva el radiocontrol"
+
+msgid "Space Researcher\\Disables using all previously researched technologies"
+msgstr "Investigador\\Desactiva las tecnologias previas investigadas"
+
+msgid "Spaceship"
+msgstr "Nave espacial"
+
+msgid "Spaceship ruin"
+msgstr "Ruina de nave espacial"
+
+msgid "Spider"
+msgstr "Araña"
+
+msgid "Spider fatally wounded"
+msgstr "Araña moribunda"
+
+msgid "Stack overflow"
+msgstr "Desbordamiento de memoría"
+
+msgid "Standard action\\Standard action of the bot (take/grab, shoot, sniff, etc)"
+msgstr "Acción base\\Acción normal de bot (recoger, disparar, rastrear, etc)"
+
+msgid "Standard controls\\Standard key functions"
+msgstr "Controles por defecto\\Funciones de teclas por defecto"
+
+msgid "Standard speed\\Reset speed to normal"
+msgstr "Velocidad normal\\Reiniciar a la velocidad por defecto"
+
+msgid "Standard\\Standard appearance settings"
+msgstr "Por defecto\\Configuración de apariencia por defecto"
+
+msgid "Start"
+msgstr "Comienzo"
+
+msgid "Starting..."
+msgstr "Comenzando..."
+
+msgid "Still working ..."
+msgstr "Trabajando en ello ..."
+
+msgid "String missing"
+msgstr "Falta string"
+
+msgid "Strip color:"
+msgstr "Color de lineas:"
+
+msgid "Subber"
+msgstr "Sub"
+
+msgid "Suit color:"
+msgstr "Color del traje"
+
+msgid "Suit\\Astronaut suit"
+msgstr "Traje\\Traje de astronauta"
+
+msgid "Summary:"
+msgstr "Resumen:"
+
+msgid "Survival kit"
+msgstr "Kit de supervivencia"
+
+msgid "Switch bots <-> buildings"
+msgstr "Cambiar a bots <-> edificios"
+
+msgid "Take off to finish the mission"
+msgstr "Despegar para terminar la misión"
+
+msgid "Target"
+msgstr "Objetivo"
+
+msgid "Target bot"
+msgstr "Bot objetivo"
+
+msgid "Terrain relief"
+msgstr "Terreno accidentado"
+
+msgid "Texture filtering\\Texture filtering"
+msgstr "Filtrado de texturas\\Filtrado de textura"
+
+msgid "Textures"
+msgstr "Texturas"
+
+#, c-format
+msgid "The address %s could not be opened in a web browser."
+msgstr "La dirección %s no pudo ser abierta en el navegador web."
+
+msgid "The battle has ended"
+msgstr "La batalla ha finalizado"
+
+msgid "The expression must return a boolean value"
+msgstr "La expresión debe devolver un valor booleano"
+
+msgid "The function returned no value"
+msgstr "La función no devolvió ningún valor"
+
+msgid "The mission is not accomplished yet (press \\key help; for more details)"
+msgstr "La misión no completada todavía (pulsa \\key help; para más detalles)"
+
+#, c-format
+msgid "The path %s could not be opened in a file explorer."
+msgstr "La ruta %s no pudo ser abierta en el explorador de archivos."
+
+msgid "The types of the two operands are incompatible"
+msgstr "Los tipos de los dos operandos son incompatibles"
+
+msgid "There are unsaved changes. Do you want to save them before leaving?"
+msgstr "Hay cambios sin salvar. ¿Deseas salvarlos antes de salir?"
+
+msgid "This class already exists"
+msgstr "Esta clase ya existe"
+
+msgid "This class does not exist"
+msgstr "Esta clase no existe"
+
+msgid "This is example code that cannot be run directly"
+msgstr "Este es un código de ejemplo que no puede ser ejecutado directamente"
+
+msgid "This is not a member of this class"
+msgstr "Este no es un miembro de esta clase"
+
+msgid "This label does not exist"
+msgstr "Esta etiqueta no existe"
+
+msgid "This menu is for userlevels from mods, but you didn't install any"
+msgstr "Este menú es para niveles de usuario de mods: no tienes ninguno instalado"
+
+msgid "This object is currently busy"
+msgstr "Este objeto esta actualmente ocupado"
+
+msgid "This object is not a member of a class"
+msgstr "Este objeto no es un miembro de una clase"
+
+msgid "This parameter needs a default value"
+msgstr "Este parámetro necesita un valor por defecto"
+
+msgid "This program is read-only, clone it to edit"
+msgstr "Programa de solo lectura, clonarlo para editarlo"
+
+msgid ""
+"This save file is from a different version of the game and might not work correctly.\n"
+"Do you want to open it anyway?"
+msgstr ""
+"Este guardado tiene una versión distinta a la actual, podría no funcionar.\n"
+"¿Quieres abrirlo de todas formas?"
+
+msgid "Thump (\\key action;)"
+msgstr "Martillar (\\key action;)"
+
+msgid "Thumper"
+msgstr "Martillador"
+
+#, c-format
+msgid "Time: %s"
+msgstr "Tiempo: %s"
+
+msgid "Titanium"
+msgstr "Titanio"
+
+msgid "Titanium available"
+msgstr "Titanio disponible"
+
+msgid "Titanium deposit (site for derrick)"
+msgstr "Depósito de titanio (sitio para perforadora)"
+
+msgid "Titanium ore"
+msgstr "Mineral de titanio"
+
+msgid "Titanium too close"
+msgstr "Titanio demasiado cerca"
+
+msgid "Titanium too far away"
+msgstr "Titanio demasiado lejos"
+
+msgid "Too close to a building"
+msgstr "Demasiado cerca de edificio"
+
+msgid "Too close to an existing flag"
+msgstr "Demasiado cerca de una bandera existente"
+
+msgid "Too close to space ship"
+msgstr "Demasiado cerca de nave espacial"
+
+msgid "Too many flags of this color (maximum 5)"
+msgstr "Demasiadas banderas de este color (máximo 5)"
+
+msgid "Too many parameters"
+msgstr "Demasiados parámetros"
+
+msgid "Tracked builder"
+msgstr "Constructor oruga"
+
+msgid "Tracked grabber"
+msgstr "Cargador oruga"
+
+msgid "Tracked orga shooter"
+msgstr "Tirador orga oruga"
+
+msgid "Tracked shooter"
+msgstr "Tirador oruga"
+
+msgid "Tracked sniffer"
+msgstr "Rastreador oruga"
+
+msgid "Transforms only titanium"
+msgstr "Transformar solo titanio"
+
+msgid "Transforms only uranium"
+msgstr "Transforma solo uranio"
+
+msgid "Transmitted information"
+msgstr "Información transmitida"
+
+msgid "Turn left (\\key left;)"
+msgstr "Girar a la izquierda (\\key left;)"
+
+msgid "Turn left\\turns the bot to the left"
+msgstr "Girar a la izquierda.\\gira el bot a la izquierda"
+
+msgid "Turn right (\\key right;)"
+msgstr "Girar a la derecha (\\key right;)"
+
+msgid "Turn right\\turns the bot to the right"
+msgstr "Girar a la derecha.\\gira el bot a la derecha"
+
+msgid "Type declaration missing"
+msgstr "Falta declaración de tipo"
+
+msgid "Unable to control enemy objects"
+msgstr "Incapaz de controlar objetos enemigos"
+
+msgid "Undo (Ctrl+Z)"
+msgstr "Deshacer (Ctrl+Z)"
+
+msgid "Unit"
+msgstr "Unidad"
+
+msgid "Unknown Object"
+msgstr "Objeto Desconocido"
+
+msgid "Unknown author"
+msgstr "Autor desconocido"
+
+msgid "Unknown command"
+msgstr "Comando desconocido"
+
+msgid "Unknown escape sequence"
+msgstr "Secuencia de escape desconocida"
+
+msgid "Unknown function"
+msgstr "Función desconocida"
+
+msgid "Up (\\key gup;)"
+msgstr "Arriba (\\key gup;)"
+
+msgid "Up\\Move the selected mod up so it's loaded sooner (mods may overwrite files from the mods above them)"
+msgstr "Subir\\Mover arriba mod seleccionado (mods inferiores pueden sobreescribir archivos de mod superior)"
+
+msgid "Uranium deposit (site for derrick)"
+msgstr "Depósito de uranio (lugar para perforadora)"
+
+msgid "Uranium ore"
+msgstr "Mineral de uranio"
+
+msgid "User levels"
+msgstr "Niveles de Usuario"
+
+msgid "Variable name missing"
+msgstr "Falta el nombre de variable"
+
+msgid "Variable not declared"
+msgstr "Variable no declarada"
+
+msgid "Variable not initialized"
+msgstr "Variable no inicializada"
+
+msgid "Vault"
+msgstr "Refugio"
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "Vertical Synchronization\\Limits the number of frames per second to display frequency"
+msgstr "Sincronización Vertical\\Limita el número de fps a frecuencia de monitor"
+
+msgid "Violet flag"
+msgstr "Bandera violeta"
+
+msgid "Void parameter"
+msgstr "Parámetro vacío"
+
+msgid "Wasp"
+msgstr "Avispa"
+
+msgid "Wasp fatally wounded"
+msgstr "Abeja moribunda"
+
+msgid "Waste"
+msgstr "Desechos"
+
+msgid "Website"
+msgstr "Página Web"
+
+msgid "Wheeled builder"
+msgstr "Constructor rodante"
+
+msgid "Wheeled grabber"
+msgstr "Cargador rodante"
+
+msgid "Wheeled orga shooter"
+msgstr "Tirador orga rodante"
+
+msgid "Wheeled shooter"
+msgstr "Tirador rodante"
+
+msgid "Wheeled sniffer"
+msgstr "Rastreador rodante"
+
+msgid "Winged builder"
+msgstr "Constructor volador"
+
+msgid "Winged grabber"
+msgstr "Cargador volador"
+
+msgid "Winged orga shooter"
+msgstr "Tirador orga volador"
+
+msgid "Winged shooter"
+msgstr "Tirador volador"
+
+msgid "Winged sniffer"
+msgstr "Rastreador volador"
+
+msgid "Withdraw shield (\\key action;)"
+msgstr "Retirar escudo (\\key action;)"
+
+msgid "Workshop\\Open the workshop to search for mods"
+msgstr "Taller\\Abrir el taller para buscar mods"
+
+msgid "Worm"
+msgstr "Gusano"
+
+msgid "Worm fatally wounded"
+msgstr "Gusano moribundo"
+
+msgid "Wreckage"
+msgstr "Escombros"
+
+msgid "Write error"
+msgstr "Error de escritura"
+
+msgid "Wrong type for the assignment"
+msgstr "Asignación con tipo equivocado"
+
+msgid "Yellow flag"
+msgstr "Bandera Amarilla"
+
+msgid "Yes"
+msgstr "Si"
+
+msgid "You can fly with the keys (\\key gup;) and (\\key gdown;)"
+msgstr "Puedes volar con las teclas (\\key gup;) y (\\key gdown;)"
+
+msgid "You can not carry a radioactive object"
+msgstr "No puedes agarrar un objeto radiactivo"
+
+msgid "You can not carry an object under water"
+msgstr "No puedes cargar un objeto bajo el agua"
+
+#, c-format
+msgid "You cannot use \"%s\" in this exercise (used: %d)"
+msgstr "No puedes usar \"%s\" en este ejercicio (usado %d)"
+
+msgid "You found a usable object"
+msgstr "Has encontrado un objeto"
+
+#, c-format
+msgid "You have to use \"%1$s\" at least once in this exercise (used: %2$d)"
+msgid_plural "You have to use \"%1$s\" at least %3$d times in this exercise (used: %2$d)"
+msgstr[0] "Tienes que usar \"%1$s\" al menos una vez en el ejercicio (usado: %2$d)"
+msgstr[1] "Tienes que usar \"%1$s\" al menos %3$d veces en el ejercicio (usado: %2$d)"
+
+#, c-format
+msgid "You have to use \"%1$s\" at most once in this exercise (used: %2$d)"
+msgid_plural "You have to use \"%1$s\" at most %3$d times in this exercise (used: %2$d)"
+msgstr[0] "Tienes que usar \"%1$s\" al menos una vez en este ejercicio (usado: %2$d)"
+msgstr[1] "Tienes que usar \"%1$s\" al menos %3$d veces en este ejercicio (usado: %2$d)"
+
+msgid "You must get on the spaceship to take off"
+msgstr "Debes subirte a la nave espacial para despegar"
+
+msgid "Zoom mini-map"
+msgstr "Zoom de minimapa"
+
+msgid "\\Blue flags"
+msgstr "\\Banderas azules"
+
+msgid "\\Eyeglasses 1"
+msgstr "\\Gafas 1"
+
+msgid "\\Eyeglasses 2"
+msgstr "\\Gafas 2"
+
+msgid "\\Eyeglasses 3"
+msgstr "\\Gafas 3"
+
+msgid "\\Eyeglasses 4"
+msgstr "\\Gafas 4"
+
+msgid "\\Eyeglasses 5"
+msgstr "\\Gafas 5"
+
+msgid "\\Face 1"
+msgstr "\\Cara 1"
+
+msgid "\\Face 2"
+msgstr "\\Cara 2"
+
+msgid "\\Face 3"
+msgstr "\\Cara 3"
+
+msgid "\\Face 4"
+msgstr "\\Cara 4"
+
+msgid "\\Green flags"
+msgstr "\\Banderas verdes"
+
+msgid "\\New player name"
+msgstr "\\Nuevo nombre de jugador"
+
+msgid "\\No eyeglasses"
+msgstr "\\Sin gafas"
+
+msgid "\\Raise the pencil"
+msgstr "\\Levantar lápiz"
+
+msgid "\\Red flags"
+msgstr "\\Banderas rojas"
+
+msgid "\\Return to Colobot: Gold Edition"
+msgstr "\\Volver a Colobot: Edición Oro"
+
+msgid "\\SatCom on standby"
+msgstr "\\ComSat a la espera"
+
+msgid "\\Start recording"
+msgstr "\\Empezar grabación"
+
+msgid "\\Stop recording"
+msgstr "\\Parar grabación"
+
+msgid "\\Turn left"
+msgstr "\\Girar a la izq."
+
+msgid "\\Turn right"
+msgstr "\\Girar a la der."
+
+msgid "\\Use the black pencil"
+msgstr "\\Usar lápiz negro"
+
+msgid "\\Use the blue pencil"
+msgstr "\\Usar lápiz azul"
+
+msgid "\\Use the brown pencil"
+msgstr "\\Usar lápiz marrón"
+
+msgid "\\Use the green pencil"
+msgstr "\\Usar lápiz verde"
+
+msgid "\\Use the orange pencil"
+msgstr "\\Usar lápiz naranja"
+
+msgid "\\Use the purple pencil"
+msgstr "\\Usar lápiz violeta"
+
+msgid "\\Use the red pencil"
+msgstr "\\Usar lápiz rojo"
+
+msgid "\\Use the yellow pencil"
+msgstr "\\Usar lápiz amarillo"
+
+msgid "\\Violet flags"
+msgstr "\\Banderas violetas"
+
+msgid "\\Yellow flags"
+msgstr "\\Banderas amarillas"
+
+msgid "by"
+msgstr "por"
+
+msgid "colobot.info"
+msgstr "colobot.info"
+
+msgid "epsitec.com"
+msgstr "epsitec.com"
